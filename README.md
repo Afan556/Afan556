@@ -5,11 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=afan556" alt="afan556" /></a> </p>
 
-- 🔭 I currently worked on [RemoteMind – Cognitive Load Tracker for Remote Workers](https://github.com/Afan556/RemoteMind)
-
 - 🌱 I’m currently learning **Deep Learning (PyTorch, TensorFlow), Streamlit**
 
-- 👯 I’m looking to collaborate on **Different Data science projects**
+- 👯 I’m looking to collaborate on **Different AI projects**
 
 - 🤝 I’m looking for help with **Deep learning**
 
